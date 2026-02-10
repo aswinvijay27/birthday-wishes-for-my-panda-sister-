@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Happy Birthday Sister 🎉</title>
+  <style>
+    body {
+      background: linear-gradient(to right, #ff9a9e, #fad0c4);
+      font-family: Arial, sans-serif;
+      text-align: center;
+      padding-top: 100px;
+    }
+
+    h1 {
+      font-size: 50px;
+      color: #fff;
+    }
+
+    p {
+      font-size: 22px;
+      color: #fff;
+    }
+
+    button {
+      padding: 12px 20px;
+      font-size: 18px;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      background-color: #fff;
+      color: #ff5f7e;
+    }
+
+    button:hover {
+      background-color: #ffe3ea;
+    }
+  </style>
+</head>
+<body>
+
+  <h1 id="title">🎂 Happy Birthday! 🎂</h1>
+  <p id="message">Click the button for a surprise 💝</p>
+  <button onclick="showWish()">Click Me 🎉</button>
+
+  <script>
+    function showWish() {
+      document.getElementById("title").innerText =
+        "🎉 Happy Birthday, My Dear panda! 🎉";
+
+      document.getElementById("message").innerText =
+        "May your life be filled with love, laughter, and endless happiness 💖";
+    }
+  </script>
+
+</body>
+</html>
